@@ -1,0 +1,25 @@
+
+{
+  "name": "sauce_bdd",
+  "version": "1.0.0",
+  "main": "index.js",
+ "scripts": {
+  "test": "NODE_OPTIONS='--import tsx' cucumber-js",
+  "test-tags": "NODE_OPTIONS='--import tsx' cucumber-js --tags @smoke",
+  "test-data": "NODE_OPTIONS='--import tsx' cucumber-js --tags @rowshashes"
+},
+  "type": "commonjs",
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.2",
+    "dotenv": "^18.0.10",
+    "winston": "^3.19.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  }
+}
